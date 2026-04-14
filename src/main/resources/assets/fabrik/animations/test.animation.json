@@ -1,0 +1,15 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.test_mob.idle": {
+            "loop": true,
+            "animation_length": 1,
+            "bones": {}
+        },
+        "animation.test_mob.walk": {
+            "loop": true,
+            "animation_length": 1,
+            "bones": {}
+        }
+    }
+}
